@@ -29,13 +29,11 @@ calc = load("aimnet2-rxn_0", "models/aimnet2-rxn_0__paired-4__seed1.pt", length=
 What to expect: the false effect is zero by construction and the substituent trends of the ester and
 Diels–Alder series improve on average. **Absolute barriers do not improve**, and for the Diels–Alder reaction their
 mean error is larger than for the released models. The models were tested for neutral closed-shell molecules in the
-gas phase only.
+gas phase only. They are research models that show where an error comes from, not a general replacement for AIMNet2.
 
 **Do not use these models for ions.** For the deprotonation of benzoic acid, a neutral molecule 100 Å away changed the
 energy by about 10 kcal/mol on average, compared with about 2 kcal/mol for the released models, because the total charge
 of an ion is still shared by the whole system. `local_charge.py` gives a warning if the charge is not zero.
-
- They are research models that show where an error comes from, not a general replacement for AIMNet2.
 
 ## Contents
 
