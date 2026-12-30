@@ -46,7 +46,7 @@ gas phase only. They are research models that show where an error comes from, no
 | `experiments/transfer`, `experiments/absolute` | Diels–Alder reaction and full barriers |
 | `experiments/repair` | first training round and environment used by the others |
 | `results/` | output of every model and every training run |
-| `models/` | description and checksums of the trained weights, which are attached to the release |
+| `models/` | trained weights (36 files, about 320 MB) with checksums |
 
 The job files in `experiments/` were written for one GPU cluster (Slurm) and need local changes.
 
