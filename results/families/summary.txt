@@ -1,0 +1,87 @@
+
+ester: NO2 minus NMe2, 10 remote bridges
+  model                  far molecule  mean signed error  mean abs. error  wrong sign   noise
+  AceFF-1.0                     -0.00               0.79             0.79        0/10    0.00
+  AceFF-1.1                     -0.00               0.80             0.80        0/10    0.00
+  AceFF-2.0                     -1.60              -1.79             1.79        0/10    0.00
+  DPA4-Air                      -0.00               0.14             0.14        0/10    0.00
+  DPA4-Plus                      0.00               0.13             0.13        0/10    0.00
+  MACE-OFF23                     0.00               0.56             0.56        1/10    0.00
+  MACE-OMOL                      0.00               0.32             0.32        0/10    0.00
+  MACE-POLAR-L                   0.26               0.42             0.42        1/10    0.00
+  MACE-POLAR-M                  -0.14               0.05             0.07        0/10    0.01
+  MACE-POLAR-S                   0.56               0.87             0.87        5/10    0.00
+  OrbMol-v2                     -0.14               0.10             0.10        0/10    0.00
+  OrbMol                        -0.11               0.05             0.06        0/10    0.00
+  aimnet2-nse_0                  1.23               1.59             1.59        9/10     nan
+  aimnet2-nse_1                  0.10               0.58             0.61        2/10     nan
+  aimnet2-nse_2                  0.31               0.22             0.33        0/10     nan
+  aimnet2-nse_3                 -0.73              -0.11             0.27        0/10     nan
+  aimnet2-rxn_0                  0.01               0.11             0.19        0/10     nan
+  aimnet2-rxn_1                  0.22               0.64             0.64        1/10     nan
+  aimnet2-rxn_2                  0.50               1.11             1.11        9/10     nan
+  aimnet2-rxn_3                 -0.36               0.06             0.20        0/10     nan
+  aimnet2-wb97m-d3_0             0.36               0.28             0.44        0/10     nan
+  aimnet2-wb97m-d3_1             0.98               1.28             1.28        9/10     nan
+  aimnet2-wb97m-d3_2             1.07               1.22             1.22        9/10     nan
+  aimnet2-wb97m-d3_3             0.51               0.89             0.89        8/10     nan
+
+diels_alder: NO2 minus NMe2, 7 remote bridges
+  model                  far molecule  mean signed error  mean abs. error  wrong sign   noise
+  AceFF-1.0                      0.00              -0.93             0.93        0/7     0.00
+  AceFF-1.1                      0.00              -0.94             0.94        1/7     0.00
+  AceFF-2.0                     -1.93              -2.85             2.85        7/7     0.00
+  DPA4-Air                       0.00               0.21             0.21        0/7     0.00
+  DPA4-Plus                      0.00               0.26             0.26        0/7     0.00
+  MACE-OFF23                     0.00              -1.02             1.02        6/7     0.00
+  MACE-OMOL                      0.00               0.05             0.13        0/7     0.00
+  MACE-POLAR-L                   0.45               0.35             0.35        0/7     0.01
+  MACE-POLAR-M                   0.85               0.52             0.52        0/7     0.01
+  MACE-POLAR-S                   0.79               0.34             0.50        0/7     0.00
+  OrbMol-v2                     -0.00              -0.02             0.04        0/7     0.01
+  OrbMol                         0.72               0.55             0.55        0/7     0.01
+  aimnet2-nse_0                 -1.55              -0.54             0.54        0/7      nan
+  aimnet2-nse_1                  0.01              -0.14             0.24        0/7      nan
+  aimnet2-nse_2                 -1.28              -0.33             0.33        0/7      nan
+  aimnet2-nse_3                 -1.64              -0.29             0.29        0/7      nan
+  aimnet2-rxn_0                  0.23               0.56             0.56        0/7      nan
+  aimnet2-rxn_1                  0.69               0.58             0.58        0/7      nan
+  aimnet2-rxn_2                  0.50               0.51             0.51        0/7      nan
+  aimnet2-rxn_3                  0.78               1.10             1.10        0/7      nan
+  aimnet2-wb97m-d3_0             0.83               0.54             0.55        0/7      nan
+  aimnet2-wb97m-d3_1             0.43               0.40             0.46        0/7      nan
+  aimnet2-wb97m-d3_2             0.39               0.47             0.54        0/7      nan
+  aimnet2-wb97m-d3_3             0.04               0.22             0.43        0/7      nan
+
+hydration: NO2 minus NMe2, 3 remote bridges
+  model                  far molecule  mean signed error  mean abs. error  wrong sign   noise
+  AceFF-1.0                      0.00               1.02             1.02        1/3     0.00
+  AceFF-1.1                      0.00               1.11             1.11        1/3     0.00
+  AceFF-2.0                      0.41               0.15             0.31        0/3     0.00
+  DPA4-Air                      -0.00              -0.00             0.01        0/3     0.00
+  DPA4-Plus                      0.00               0.03             0.04        0/3     0.00
+  MACE-OFF23                     0.00               0.99             0.99        2/3     0.00
+  MACE-OMOL                      0.00               0.12             0.12        0/3     0.00
+  MACE-POLAR-L                  -0.03               0.14             0.14        0/3     0.01
+  MACE-POLAR-M                  -0.08               0.09             0.09        0/3     0.02
+  MACE-POLAR-S                  -0.35               0.18             0.24        0/3     0.00
+  OrbMol-v2                     -0.01              -0.03             0.03        0/3     0.00
+  OrbMol                        -0.05              -0.03             0.04        0/3     0.01
+  aimnet2-nse_0                  0.31               0.27             0.37        0/3      nan
+  aimnet2-nse_1                  0.13              -0.36             0.51        0/3      nan
+  aimnet2-nse_2                  0.46              -0.16             0.35        0/3      nan
+  aimnet2-nse_3                  0.46              -0.47             0.51        0/3      nan
+  aimnet2-rxn_0                 -0.39              -0.38             0.39        0/3      nan
+  aimnet2-rxn_1                 -0.51              -0.20             0.38        0/3      nan
+  aimnet2-rxn_2                 -0.15              -0.17             0.29        0/3      nan
+  aimnet2-rxn_3                 -0.49              -0.37             0.37        0/3      nan
+  aimnet2-wb97m-d3_0             0.16              -0.31             0.31        0/3      nan
+  aimnet2-wb97m-d3_1            -0.16              -0.19             0.39        0/3      nan
+  aimnet2-wb97m-d3_2            -0.02               0.01             0.31        0/3      nan
+  aimnet2-wb97m-d3_3             0.04              -0.14             0.45        0/3      nan
+
+Correlation of the far-molecule effect with the mean signed error (r, rank r), and of its size with the mean absolute error
+  ester        24 models   signed  0.92  0.83   size  0.81  0.61   |  10 families  signed  0.90   size  0.79
+  diels_alder  24 models   signed  0.73  0.81   size  0.45  0.27   |  10 families  signed  0.69   size  0.25
+  hydration    24 models   signed  0.07  0.14   size -0.02  0.17   |  10 families  signed  0.21   size  0.16
+  families: AIMNet2-nse, AIMNet2-rxn, AIMNet2-wb97m-d3, AceFF, DPA4, MACE-OFF23, MACE-OMOL, MACE-POLAR, OrbMol, OrbMol-v2

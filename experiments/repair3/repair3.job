@@ -1,0 +1,18 @@
+#!/bin/bash -l
+#SBATCH --job-name=repair3
+#SBATCH --ntasks=16
+#SBATCH --gres=gpu:a40:1
+#SBATCH --time=24:00:00
+#SBATCH --export=NONE
+#SBATCH --output=repair3_%j.out
+#SBATCH --error=repair3_%j.err
+unset SLURM_EXPORT_ENV
+cd "$SLURM_SUBMIT_DIR"
+module load python/3.12-base
+OLD="$PWD/../repair"
+[ -x "$OLD/venv/bin/python" ] || { echo "Put repair3 next to the repair folder: $OLD/venv not found"; exit 1; }
+export AIMNET_CACHE_DIR="$OLD/weights" OMP_NUM_THREADS=2 WARP_CACHE_PATH="${TMPDIR:-/tmp}/warp"
+"$OLD/venv/bin/python" train.py
+"$OLD/venv/bin/python" summarize.py | tee summary.txt
+tar -czf repair3_results.tar.gz results summary.txt repair3_"$SLURM_JOB_ID".out
+echo 'Send back: repair3_results.tar.gz   (keep the models folder on the cluster)'

@@ -1,0 +1,20 @@
+#!/bin/bash -l
+#SBATCH --job-name=families
+#SBATCH --ntasks=16
+#SBATCH --gres=gpu:a40:1
+#SBATCH --time=24:00:00
+#SBATCH --export=NONE
+#SBATCH --output=families_%j.out
+#SBATCH --error=families_%j.err
+unset SLURM_EXPORT_ENV
+cd "$SLURM_SUBMIT_DIR"
+module load python/3.12-base
+export HF_HOME="$PWD/hf" HF_HUB_OFFLINE=1 FAIRCHEM_CACHE_DIR="$PWD/weights/uma" WARP_CACHE_PATH="${TMPDIR:-/tmp}/warp" OMP_NUM_THREADS=4
+run() { e=$1; shift; [ -f "$e/ok" ] || { echo "SKIPPED $* ($e missing)"; return; }; for m in "$@"; do "$e/bin/python" screen.py "$m" > "log_$m.txt" 2>&1 && tail -1 "log_$m.txt" || echo "FAILED $m: $(tail -1 "log_$m.txt")"; done; }
+run envA MACE-OFF23 MACE-OMOL MACE-POLAR-S MACE-POLAR-M MACE-POLAR-L AceFF-1.0 AceFF-1.1 AceFF-2.0
+run envC DPA4-Air DPA4-Plus
+run envA OrbMol OrbMol-v2
+run envB UMA-s-1.2.1 UMA-m-1.1 eSEN-sm
+python3 summarize.py | tee summary.txt
+tar -czf families_results.tar.gz results log_*.txt summary.txt families_"$SLURM_JOB_ID".out
+echo 'Send back: families_results.tar.gz'

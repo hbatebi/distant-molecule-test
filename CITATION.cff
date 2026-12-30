@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or these data, please cite them as below."
+title: "Distant-molecule test for reactivity trends of machine-learned interatomic potentials"
+type: software
+authors:
+  - family-names: Batebi
+    given-names: Hossein
+    affiliation: "Department of Physics, Freie Universität Berlin"
+    orcid: "https://orcid.org/0000-0002-0714-9700"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/hbatebi/distant-molecule-test"

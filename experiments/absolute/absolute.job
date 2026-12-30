@@ -1,0 +1,16 @@
+#!/bin/bash -l
+#SBATCH --job-name=absolute
+#SBATCH --ntasks=16
+#SBATCH --gres=gpu:a40:1
+#SBATCH --time=00:30:00
+#SBATCH --export=NONE
+#SBATCH --output=absolute_%j.out
+#SBATCH --error=absolute_%j.err
+unset SLURM_EXPORT_ENV
+cd "$SLURM_SUBMIT_DIR"
+module load python/3.12-base
+OLD="$PWD/../repair"
+[ -x "$OLD/venv/bin/python" ] || { echo "Put absolute next to the repair folder: $OLD/venv not found"; exit 1; }
+export AIMNET_CACHE_DIR="$OLD/weights" OMP_NUM_THREADS=2 WARP_CACHE_PATH="${TMPDIR:-/tmp}/warp"
+"$OLD/venv/bin/python" absolute.py
+echo "Send back: absolute.json"

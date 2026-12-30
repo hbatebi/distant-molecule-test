@@ -1,0 +1,7 @@
+{
+  "title": "Distant-molecule test for reactivity trends of machine-learned interatomic potentials",
+  "upload_type": "software",
+  "creators": [{"name": "Batebi, Hossein", "affiliation": "Department of Physics, Freie Universität Berlin", "orcid": "0000-0002-0714-9700"}],
+  "license": "MIT",
+  "keywords": ["machine-learned interatomic potentials", "substituent effects", "reaction barriers", "charge equilibration"]
+}

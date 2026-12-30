@@ -1,0 +1,5 @@
+numpy
+ase
+# for local_charge.py:
+# aimnet==0.2.6
+# torch
