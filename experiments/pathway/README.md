@@ -40,6 +40,6 @@ Second question: how much of the improvement by further training on DFT data com
 
 ## Result, added after the run on 30 December 2026
 A was met (r = 0.95 for both reactions). B was met for the ester (0.91 to -0.15) but not for the Diels-Alder reaction (0.90 to -0.95).
-D was not met (range 0.31 against a limit of 0.24 for the ester, 1.59 against 0.61 for the Diels-Alder reaction). The claim is
+D was not met (range 0.31 against a limit of 0.24 for the ester, 1.59 against 0.62 for the Diels-Alder reaction). The claim is
 therefore not made. The program does not count the choice "substituent only" in D, which the plan did not mention; including it
 makes D worse. The full output is in `results/pathway/summary.txt`.
