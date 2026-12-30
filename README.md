@@ -23,7 +23,7 @@ effect through a molecule; `report` therefore also compares with DFT.
 
 ```python
 from local_charge import load
-calc = load("aimnet2-rxn_0", "models/repair4/aimnet2-rxn_0__paired-4__seed1.pt", length=4.0)
+calc = load("aimnet2-rxn_0", "models/aimnet2-rxn_0__paired-4__seed1.pt", length=4.0)
 ```
 
 What to expect: the false effect is zero by construction and the substituent trends of the ester and
@@ -46,7 +46,7 @@ gas phase only. They are research models that show where an error comes from, no
 | `experiments/transfer`, `experiments/absolute` | Diels–Alder reaction and full barriers |
 | `experiments/repair` | first training round and environment used by the others |
 | `results/` | output of every model and every training run |
-| `models/` | trained weights, see `models/README.md` |
+| `models/` | description and checksums of the trained weights, which are attached to the release |
 
 The job files in `experiments/` were written for one GPU cluster (Slurm) and need local changes.
 

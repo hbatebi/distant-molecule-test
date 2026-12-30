@@ -5,7 +5,7 @@ Local step:     the surplus of atom j goes to the atoms near j, with weight f_k 
 The total charge stays exact, and for a very long length the released step returns.
 
     from local_charge import load
-    calc = load("aimnet2-rxn_0", "models/repair4/aimnet2-rxn_0__paired-4__seed1.pt", length=4.0)
+    calc = load("aimnet2-rxn_0", "models/aimnet2-rxn_0__paired-4__seed1.pt", length=4.0)
 
 Tested for neutral closed-shell molecules only. For ions the total charge is still shared by the whole system.
 All atom pairs are evaluated, so memory grows with the square of the number of atoms.
