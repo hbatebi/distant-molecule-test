@@ -29,7 +29,13 @@ calc = load("aimnet2-rxn_0", "models/aimnet2-rxn_0__paired-4__seed1.pt", length=
 What to expect: the false effect is zero by construction and the substituent trends of the ester and
 Diels–Alder series improve on average. **Absolute barriers do not improve**, and for the Diels–Alder reaction their
 mean error is larger than for the released models. The models were tested for neutral closed-shell molecules in the
-gas phase only. They are research models that show where an error comes from, not a general replacement for AIMNet2.
+gas phase only.
+
+**Do not use these models for ions.** For the deprotonation of benzoic acid, a neutral molecule 100 Å away changed the
+energy by about 10 kcal/mol on average, compared with about 2 kcal/mol for the released models, because the total charge
+of an ion is still shared by the whole system. `local_charge.py` gives a warning if the charge is not zero.
+
+ They are research models that show where an error comes from, not a general replacement for AIMNet2.
 
 ## Contents
 
@@ -38,6 +44,7 @@ gas phase only. They are research models that show where an error comes from, no
 | `distant_molecule_test.py` | test for any ASE calculator |
 | `local_charge.py` | local charge correction and loader for the trained weights |
 | `data/` | structures and DFT energies (ωB97M-D3(BJ)/def2-TZVPP, kcal/mol) of the three reactions |
+| `data/xyz/` | the same structures as xyz files, with the optimized transition structures and reactants |
 | `experiments/families` | test of 24 released models, with the analysis plan written beforehand |
 | `experiments/probe` | dependence on distance |
 | `experiments/repair2` | training on DFT data |
@@ -53,4 +60,4 @@ The job files in `experiments/` were written for one GPU cluster (Slurm) and nee
 ## License and credit
 
 Code: MIT. Structures, energies and results: CC BY 4.0. The trained weights are derived from the released AIMNet2 models
-(MIT, https://github.com/isayevlab/aimnetcentral); please cite the AIMNet2 publications as well.
+(MIT, https://github.com/isayevlab/aimnetcentral, see `THIRD_PARTY_NOTICES`); please cite the AIMNet2 publications as well.

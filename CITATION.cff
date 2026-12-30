@@ -7,6 +7,6 @@ authors:
     given-names: Hossein
     affiliation: "Department of Physics, Freie Universität Berlin"
     orcid: "https://orcid.org/0000-0002-0714-9700"
-version: 0.1.0
+version: 1.0.0
 license: MIT
 repository-code: "https://github.com/hbatebi/distant-molecule-test"

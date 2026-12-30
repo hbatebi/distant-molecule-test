@@ -7,7 +7,8 @@ The total charge stays exact, and for a very long length the released step retur
     from local_charge import load
     calc = load("aimnet2-rxn_0", "models/aimnet2-rxn_0__paired-4__seed1.pt", length=4.0)
 
-Tested for neutral closed-shell molecules only. For ions the total charge is still shared by the whole system.
+For neutral closed-shell molecules only. Do not use it for ions: their total charge is still shared by the whole
+system, and errors from distant molecules become larger than in the released models.
 All atom pairs are evaluated, so memory grows with the square of the number of atoms.
 """
 import warnings
@@ -53,6 +54,7 @@ class LocalAIMNet2:
                 for (_, p), q in zip(pars, new): p.copy_(q)
 
     def __call__(self, numbers, positions, charge=0.0):
+        if charge: warnings.warn("The local charge correction is not reliable for ions: distant molecules can change the energy by more than 10 kcal/mol.")
         t = self.t; n = len(numbers); _length[0] = self.length
         try:
             with warnings.catch_warnings():
