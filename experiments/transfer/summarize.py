@@ -2,7 +2,7 @@
 """Summary: NO2 minus NMe2 (kcal/mol), mean over models, and number of models with a positive value."""
 import json, re
 from pathlib import Path
-R = Path(__file__).resolve().parent / "results"; mean = lambda v: sum(v) / len(v) if v else float("nan")
+R = next(p for p in (Path(__file__).resolve().parent / "results", Path(__file__).resolve().parents[2] / "results" / "transfer") if p.exists()); mean = lambda v: sum(v) / len(v) if v else float("nan")
 def span(r): d = dict(zip(r["sub"], r["model"])); return d["NO2"] - d["NMe2"]
 X = {}
 for f in sorted(R.glob("*.json")): X.setdefault(re.sub(r"_seed\d$", "", f.stem.split("__")[1] if f.stem.count("__") == 1 else f.stem.split("__", 1)[1]), []).append(json.loads(f.read_text()))

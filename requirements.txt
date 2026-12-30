@@ -3,3 +3,4 @@ ase
 # for local_charge.py:
 # aimnet==0.2.6
 # torch
+dftd3==1.7.0      # only for analysis/dispersion.py

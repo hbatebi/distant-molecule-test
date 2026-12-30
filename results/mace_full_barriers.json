@@ -1,0 +1,58 @@
+{
+ "MACE-OMOL": {
+  "energies_kcal": {
+   "water_dimer": -95930.51181328268,
+   "anhydride": -238045.0161942516,
+   "furan": -289335.2630258953,
+   "da_endo": -527368.0509965596,
+   "da_exo": -527366.422740129,
+   "phenyl_ester": -288741.0015764079,
+   "phenyl_ts": -384643.085927215,
+   "biphenyl_ester": -433728.54002743954,
+   "biphenyl_ts": -529630.7131371883,
+   "stilbene_ester": -482293.7858111858,
+   "stilbene_ts": -578195.8947540809,
+   "terphenyl_ester": -578715.949998139,
+   "terphenyl_ts": -674618.1310964245,
+   "relaxed_ester": -433729.0185554888,
+   "relaxed_ts": -529632.1352878661
+  },
+  "barriers": {
+   "ester phenyl": 28.42746247560717,
+   "ester biphenyl": 28.338703533867374,
+   "ester stilbene": 28.402870387537405,
+   "ester terphenyl": 28.330714997136965,
+   "ester biphenyl relaxed": 27.395080905291252,
+   "Diels-Alder endo": 12.228223587269895,
+   "Diels-Alder exo": 13.856480017770082
+  }
+ },
+ "MACE-POLAR-M": {
+  "energies_kcal": {
+   "water_dimer": -95930.53352566554,
+   "anhydride": -238044.91080313383,
+   "furan": -289334.9816039877,
+   "da_endo": -527365.0958698329,
+   "da_exo": -527363.2125548888,
+   "phenyl_ester": -288740.6173115907,
+   "phenyl_ts": -384643.30173087027,
+   "biphenyl_ester": -433727.5713639981,
+   "biphenyl_ts": -529630.1452379589,
+   "stilbene_ester": -482292.59315547545,
+   "stilbene_ts": -578195.1318388686,
+   "terphenyl_ester": -578714.5202329466,
+   "terphenyl_ts": -674617.0654422174,
+   "relaxed_ester": -433728.04891569965,
+   "relaxed_ts": -529631.555038207
+  },
+  "barriers": {
+   "ester phenyl": 27.849106385954656,
+   "ester biphenyl": 27.9596517047612,
+   "ester stilbene": 27.99484227236826,
+   "ester terphenyl": 27.98831639473792,
+   "ester biphenyl relaxed": 27.027403158252127,
+   "Diels-Alder endo": 14.796537288581021,
+   "Diels-Alder exo": 16.679852232686244
+  }
+ }
+}

@@ -7,13 +7,14 @@ charge correction that removes it from AIMNet2, and all structures, DFT energies
 ## Test your model
 
 Any potential with an ASE calculator can be tested. No reference data and no training are needed.
+`false_effect` needs four energies per reaction; `report` also compares the bonded substituents with DFT.
 
 ```python
 from distant_molecule_test import report
 report(calculator)            # rotations=24 for models that are not exactly rotation-invariant
 ```
 
-The exact result is 0. As a check of the installation, MACE-POLAR-1-M gives −0.14 (ester) and
+The expected result is 0. As a check of the installation, MACE-POLAR-1-M gives −0.14 (ester) and
 +0.86 kcal/mol (Diels–Alder), and MACE-OMOL gives 0.00 for both.
 
 A result of zero does not show that a model is accurate. It can still transmit too little of a real substituent
@@ -43,6 +44,10 @@ of an ion is still shared by the whole system. `local_charge.py` gives a warning
 | `local_charge.py` | local charge correction and loader for the trained weights |
 | `data/` | structures and DFT energies (ωB97M-D3(BJ)/def2-TZVPP, kcal/mol) of the three reactions |
 | `data/xyz/` | the same structures as xyz files, with the optimized transition structures and reactants |
+| `data/additional_reference.json` | esters without a bridge and with identical reacting center, substituted exo transition structures, ωB97M-V energies |
+| `analysis/measured_rates.py` | DFT and all models against published rate constants for the biphenyl ester |
+| `analysis/dispersion.py` | D3 term of AIMNet2-rxn; turns the raw `results/absolute.json` into `results/absolute_corrected.json` |
+| `analysis/mace_full_barriers.py` | full barriers of MACE-OMOL and MACE-POLAR-M, stored in `results/mace_full_barriers.json` |
 | `experiments/families` | test of 24 released models, with the analysis plan written beforehand |
 | `experiments/probe` | dependence on distance |
 | `experiments/repair2` | training on DFT data |
@@ -51,7 +56,11 @@ of an ion is still shared by the whole system. `local_charge.py` gives a warning
 | `experiments/transfer`, `experiments/absolute` | Diels–Alder reaction and full barriers |
 | `experiments/repair` | first training round and environment used by the others |
 | `results/` | output of every model and every training run |
-| `models/` | trained weights (36 files, about 320 MB) with checksums |
+| `models/` | weights trained with the local charge correction (36 files, about 320 MB) with checksums; weights of the other training versions are not included |
+
+Each `experiments/*/summarize.py` reads the stored output in `results/` and prints the numbers of the study.
+The training series contains esters without a bridge whose reacting centers differ between the substituents
+(`ester/phenyl_*`); they were not used as reference for the direct substituent effect.
 
 The job files in `experiments/` were written for one GPU cluster (Slurm) and need local changes.
 

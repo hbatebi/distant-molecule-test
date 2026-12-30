@@ -10,7 +10,9 @@ def corr(a, b):
     ma, mb = mean(a), mean(b); sa = sum((x - ma) ** 2 for x in a) ** .5; sb = sum((x - mb) ** 2 for x in b) ** .5
     return sum((x - ma) * (y - mb) for x, y in zip(a, b)) / (sa * sb) if sa * sb else float("nan")
 def rank(v): return [sum(w < x for w in v) + (sum(w == x for w in v) - 1) / 2 for x in v]
-M = [json.loads(f.read_text()) for d in ("results", "known") for f in sorted((H / d).glob("*.json"))]
+DIRS = (H / "results", H / "known") if (H / "results").exists() else (H.parents[1] / "results" / "families",)
+M = [json.loads(f.read_text()) for d in DIRS for f in sorted(d.glob("*.json"))]
+assert len({r["model"] for r in M}) == len(M), "a model occurs twice"
 rows = {}
 for r in M:
     for rx, B in REMOTE.items():

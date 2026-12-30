@@ -64,18 +64,22 @@ def false_effect(calc, distance=100.0, reactions=("ester", "diels_alder"), rotat
 
 
 def substituent_effects(calc, reactions=("ester", "diels_alder"), rotations=1):
-    """NO2 minus NMe2 barrier difference (kcal/mol) for every bridge: {reaction: {bridge: (model, DFT)}}."""
+    """NO2 minus NMe2 barrier difference (kcal/mol) for the remote bridges: {reaction: {bridge: (model, DFT)}}.
+    Compounds without a bridge ("phenyl") are left out. They were not part of the comparison, and the
+    ester series without a bridge in structures.json contains no NMe2 compound."""
     groups, _ = _load(); rot = _rotations(rotations); out = {}
     for (rx, bridge), g in groups.items():
-        if rx not in reactions: continue
+        if rx not in reactions or bridge == "phenyl": continue
         m = {s: _energy(calc, g[s, 1]["z"], g[s, 1]["x"], rot) - _energy(calc, g[s, 0]["z"], g[s, 0]["x"], rot) for s in ("NMe2", "NO2")}
         r = {s: g[s, 1]["E"] - g[s, 0]["E"] for s in ("NMe2", "NO2")}
         out.setdefault(rx, {})[bridge] = (m["NO2"] - m["NMe2"], r["NO2"] - r["NMe2"])
     return out
 
 
-def report(calc, **kw):
-    for rx, v in false_effect(calc, **kw).items(): print(f"{rx:12s} false effect at 100 A: {v:+.2f} kcal/mol   (exact: 0)")
-    for rx, b in substituent_effects(calc, **kw).items():
-        e = [m - d for k, (m, d) in b.items() if k != "phenyl"]
-        print(f"{rx:12s} mean error, remote substituents: {np.mean(e):+.2f} kcal/mol   wrong direction: {sum(m * d < 0 for k, (m, d) in b.items() if k != 'phenyl')}/{len(e)}")
+def report(calc, distance=100.0, reactions=("ester", "diels_alder"), rotations=1):
+    """Print the false effect (4 energies per reaction and rotation) and the comparison with DFT (4 per bridge)."""
+    for rx, v in false_effect(calc, distance, reactions, rotations).items():
+        print(f"{rx:12s} false effect at {distance:g} A: {v:+.2f} kcal/mol   (expected: 0)")
+    for rx, b in substituent_effects(calc, reactions, rotations).items():
+        e = [m - d for m, d in b.values()]
+        print(f"{rx:12s} mean error, remote substituents: {np.mean(e):+.2f} kcal/mol   wrong direction: {sum(m * d < 0 for m, d in b.values())}/{len(e)}")

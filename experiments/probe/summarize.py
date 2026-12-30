@@ -2,7 +2,7 @@
 """Summary of the probe. Standard library only. kcal/mol."""
 import json
 from pathlib import Path
-R = {f.stem: json.loads(f.read_text()) for f in sorted((Path(__file__).resolve().parent / "results").glob("*.json"))}
+R = {f.stem: json.loads(f.read_text()) for f in sorted((next(p for p in (Path(__file__).resolve().parent / "results", Path(__file__).resolve().parents[2] / "results" / "probe") if p.exists())).glob("*.json"))}
 rel = {k.split("__")[0]: v for k, v in R.items() if k.endswith("released")}
 print("1  Barrier of the ester when a substituted benzene is far away: X = NO2 minus X = NMe2. The true value is 0.")
 print(f"{'':22s}" + "".join(f"{d + ' A':>10s}" for d in ("10.0", "20.0", "50.0", "100.0", "200.0")) + "   charge on reactant, NMe2 / NO2 at 100 A")

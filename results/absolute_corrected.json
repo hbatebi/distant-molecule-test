@@ -1,0 +1,1592 @@
+{
+"d3_term": {
+"ester phenyl": -4.756539515079357,
+"ester biphenyl": -4.771612338333373,
+"ester stilbene": -4.769018826396085,
+"ester terphenyl": -4.774187186771343,
+"ester biphenyl relaxed": -4.635110384842331,
+"Diels-Alder endo": -8.360332262601261,
+"Diels-Alder exo": -8.447487791036721
+},
+"dft": {
+"ester phenyl": 28.73029999998107,
+"ester biphenyl": 28.840700000044308,
+"ester stilbene": 28.897600000011153,
+"ester terphenyl": 28.838299999930314,
+"ester biphenyl relaxed": 27.876100000037695,
+"Diels-Alder endo": 13.557499999995343,
+"Diels-Alder exo": 14.778400000068359
+},
+"models": {
+"released": [
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 27.226460484920644,
+"ester biphenyl": 27.34038766166663,
+"ester stilbene": 27.905981173603912,
+"ester terphenyl": 27.35281281322866,
+"ester biphenyl relaxed": 26.70188961515767,
+"Diels-Alder endo": 18.100667737398737,
+"Diels-Alder exo": 20.946512208963277
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 27.431460484920645,
+"ester biphenyl": 27.984387661666627,
+"ester stilbene": 28.340981173603915,
+"ester terphenyl": 28.02681281322866,
+"ester biphenyl relaxed": 27.087889615157668,
+"Diels-Alder endo": 15.28266773739874,
+"Diels-Alder exo": 15.412512208963278
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 28.93946048492064,
+"ester biphenyl": 29.003387661666626,
+"ester stilbene": 28.986981173603915,
+"ester terphenyl": 28.990812813228658,
+"ester biphenyl relaxed": 27.816889615157667,
+"Diels-Alder endo": 17.01566773739874,
+"Diels-Alder exo": 22.926512208963278
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 28.70746048492064,
+"ester biphenyl": 28.93138766166663,
+"ester stilbene": 29.019981173603917,
+"ester terphenyl": 28.829812813228656,
+"ester biphenyl relaxed": 28.222889615157666,
+"Diels-Alder endo": 15.964667737398738,
+"Diels-Alder exo": 20.292512208963277
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 28.121,
+"ester biphenyl": 27.847,
+"ester stilbene": 28.209,
+"ester terphenyl": 27.897,
+"ester biphenyl relaxed": 27.516,
+"Diels-Alder endo": 21.152,
+"Diels-Alder exo": 21.862
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 33.259,
+"ester biphenyl": 33.256,
+"ester stilbene": 33.956,
+"ester terphenyl": 33.72,
+"ester biphenyl relaxed": 33.972,
+"Diels-Alder endo": 15.427,
+"Diels-Alder exo": 17.423
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 31.822,
+"ester biphenyl": 32.17,
+"ester stilbene": 32.471,
+"ester terphenyl": 32.529,
+"ester biphenyl relaxed": 30.827,
+"Diels-Alder endo": 19.513,
+"Diels-Alder exo": 19.484
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 31.676,
+"ester biphenyl": 32.443,
+"ester stilbene": 32.417,
+"ester terphenyl": 32.831,
+"ester biphenyl relaxed": 31.326,
+"Diels-Alder endo": 19.485,
+"Diels-Alder exo": 21.517
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 29.935,
+"ester biphenyl": 29.396,
+"ester stilbene": 29.805,
+"ester terphenyl": 29.783,
+"ester biphenyl relaxed": 29.048,
+"Diels-Alder endo": 13.363,
+"Diels-Alder exo": 18.057
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 27.202,
+"ester biphenyl": 27.644,
+"ester stilbene": 28.062,
+"ester terphenyl": 27.83,
+"ester biphenyl relaxed": 27.727,
+"Diels-Alder endo": 17.911,
+"Diels-Alder exo": 18.413
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 30.412,
+"ester biphenyl": 31.304,
+"ester stilbene": 31.436,
+"ester terphenyl": 31.753,
+"ester biphenyl relaxed": 30.58,
+"Diels-Alder endo": 19.66,
+"Diels-Alder exo": 19.38
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 30.27,
+"ester biphenyl": 30.086,
+"ester stilbene": 30.606,
+"ester terphenyl": 30.51,
+"ester biphenyl relaxed": 29.319,
+"Diels-Alder endo": 17.144,
+"Diels-Alder exo": 16.307
+}
+],
+"repair2/bar_protected": [
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 24.843460484920644,
+"ester biphenyl": 25.369387661666625,
+"ester stilbene": 25.351981173603914,
+"ester terphenyl": 25.41581281322866,
+"ester biphenyl relaxed": 24.404889615157668,
+"Diels-Alder endo": 19.54466773739874,
+"Diels-Alder exo": 20.900512208963278
+},
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 23.306460484920642,
+"ester biphenyl": 23.510387661666627,
+"ester stilbene": 24.106981173603916,
+"ester terphenyl": 23.641812813228658,
+"ester biphenyl relaxed": 22.607889615157667,
+"Diels-Alder endo": 20.63666773739874,
+"Diels-Alder exo": 22.289512208963277
+},
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 19.99246048492064,
+"ester biphenyl": 20.435387661666628,
+"ester stilbene": 20.873981173603916,
+"ester terphenyl": 20.57581281322866,
+"ester biphenyl relaxed": 19.37388961515767,
+"Diels-Alder endo": 18.656667737398738,
+"Diels-Alder exo": 19.932512208963278
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 25.052460484920644,
+"ester biphenyl": 25.428387661666626,
+"ester stilbene": 25.925981173603915,
+"ester terphenyl": 25.524812813228657,
+"ester biphenyl relaxed": 24.154889615157668,
+"Diels-Alder endo": 22.85266773739874,
+"Diels-Alder exo": 22.63151220896328
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 19.388460484920643,
+"ester biphenyl": 19.571387661666627,
+"ester stilbene": 20.086981173603917,
+"ester terphenyl": 19.714812813228658,
+"ester biphenyl relaxed": 18.174889615157667,
+"Diels-Alder endo": 17.86366773739874,
+"Diels-Alder exo": 17.21951220896328
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 23.459460484920644,
+"ester biphenyl": 24.138387661666627,
+"ester stilbene": 24.058981173603915,
+"ester terphenyl": 24.167812813228657,
+"ester biphenyl relaxed": 22.715889615157668,
+"Diels-Alder endo": 19.04966773739874,
+"Diels-Alder exo": 19.12551220896328
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 29.124460484920643,
+"ester biphenyl": 28.95938766166663,
+"ester stilbene": 28.931981173603916,
+"ester terphenyl": 28.95381281322866,
+"ester biphenyl relaxed": 27.453889615157667,
+"Diels-Alder endo": 26.84366773739874,
+"Diels-Alder exo": 28.69551220896328
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 29.493460484920643,
+"ester biphenyl": 29.801387661666627,
+"ester stilbene": 29.88498117360392,
+"ester terphenyl": 29.811812813228656,
+"ester biphenyl relaxed": 28.276889615157668,
+"Diels-Alder endo": 23.57666773739874,
+"Diels-Alder exo": 26.71651220896328
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 29.431460484920645,
+"ester biphenyl": 29.48638766166663,
+"ester stilbene": 29.459981173603914,
+"ester terphenyl": 29.45381281322866,
+"ester biphenyl relaxed": 28.11388961515767,
+"Diels-Alder endo": 24.07266773739874,
+"Diels-Alder exo": 26.85951220896328
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 21.088460484920642,
+"ester biphenyl": 21.08138766166663,
+"ester stilbene": 21.242981173603916,
+"ester terphenyl": 21.036812813228657,
+"ester biphenyl relaxed": 19.715889615157668,
+"Diels-Alder endo": 21.632667737398737,
+"Diels-Alder exo": 22.926512208963278
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 19.798460484920643,
+"ester biphenyl": 19.904387661666625,
+"ester stilbene": 20.029981173603915,
+"ester terphenyl": 19.919812813228656,
+"ester biphenyl relaxed": 18.383889615157667,
+"Diels-Alder endo": 20.46366773739874,
+"Diels-Alder exo": 21.18651220896328
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 16.988460484920644,
+"ester biphenyl": 17.003387661666626,
+"ester stilbene": 17.377981173603914,
+"ester terphenyl": 17.019812813228658,
+"ester biphenyl relaxed": 15.56388961515767,
+"Diels-Alder endo": 20.35466773739874,
+"Diels-Alder exo": 21.25651220896328
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 26.121,
+"ester biphenyl": 26.471,
+"ester stilbene": 26.53,
+"ester terphenyl": 26.457,
+"ester biphenyl relaxed": 25.794,
+"Diels-Alder endo": 18.51,
+"Diels-Alder exo": 19.161
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 29.225,
+"ester biphenyl": 29.308,
+"ester stilbene": 29.631,
+"ester terphenyl": 29.288,
+"ester biphenyl relaxed": 28.781,
+"Diels-Alder endo": 16.598,
+"Diels-Alder exo": 16.913
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 32.939,
+"ester biphenyl": 33.045,
+"ester stilbene": 33.028,
+"ester terphenyl": 32.957,
+"ester biphenyl relaxed": 31.89,
+"Diels-Alder endo": 16.968,
+"Diels-Alder exo": 17.62
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 29.525,
+"ester biphenyl": 29.518,
+"ester stilbene": 29.846,
+"ester terphenyl": 29.621,
+"ester biphenyl relaxed": 30.186,
+"Diels-Alder endo": 12.541,
+"Diels-Alder exo": 14.392
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 31.344,
+"ester biphenyl": 31.138,
+"ester stilbene": 31.451,
+"ester terphenyl": 31.276,
+"ester biphenyl relaxed": 31.974,
+"Diels-Alder endo": 13.303,
+"Diels-Alder exo": 15.343
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 30.254,
+"ester biphenyl": 30.256,
+"ester stilbene": 30.761,
+"ester terphenyl": 30.366,
+"ester biphenyl relaxed": 30.568,
+"Diels-Alder endo": 12.96,
+"Diels-Alder exo": 14.959
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 29.567,
+"ester biphenyl": 29.454,
+"ester stilbene": 29.529,
+"ester terphenyl": 29.499,
+"ester biphenyl relaxed": 27.673,
+"Diels-Alder endo": 16.296,
+"Diels-Alder exo": 16.64
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 29.57,
+"ester biphenyl": 29.779,
+"ester stilbene": 29.95,
+"ester terphenyl": 29.984,
+"ester biphenyl relaxed": 27.612,
+"Diels-Alder endo": 16.268,
+"Diels-Alder exo": 16.39
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 29.019,
+"ester biphenyl": 28.751,
+"ester stilbene": 28.969,
+"ester terphenyl": 28.791,
+"ester biphenyl relaxed": 26.847,
+"Diels-Alder endo": 18.207,
+"Diels-Alder exo": 18.174
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 26.541,
+"ester biphenyl": 27.134,
+"ester stilbene": 26.91,
+"ester terphenyl": 27.233,
+"ester biphenyl relaxed": 25.539,
+"Diels-Alder endo": 16.553,
+"Diels-Alder exo": 18.009
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 26.983,
+"ester biphenyl": 27.345,
+"ester stilbene": 27.502,
+"ester terphenyl": 27.407,
+"ester biphenyl relaxed": 25.634,
+"Diels-Alder endo": 16.941,
+"Diels-Alder exo": 18.769
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 29.981,
+"ester biphenyl": 30.437,
+"ester stilbene": 30.389,
+"ester terphenyl": 30.479,
+"ester biphenyl relaxed": 28.748,
+"Diels-Alder endo": 17.994,
+"Diels-Alder exo": 19.499
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 21.593,
+"ester biphenyl": 21.57,
+"ester stilbene": 21.371,
+"ester terphenyl": 21.562,
+"ester biphenyl relaxed": 21.157,
+"Diels-Alder endo": 15.081,
+"Diels-Alder exo": 17.469
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 22.305,
+"ester biphenyl": 22.088,
+"ester stilbene": 22.258,
+"ester terphenyl": 22.194,
+"ester biphenyl relaxed": 21.506,
+"Diels-Alder endo": 16.604,
+"Diels-Alder exo": 19.547
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 28.576,
+"ester biphenyl": 28.33,
+"ester stilbene": 28.614,
+"ester terphenyl": 28.454,
+"ester biphenyl relaxed": 27.71,
+"Diels-Alder endo": 17.31,
+"Diels-Alder exo": 20.334
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 25.701,
+"ester biphenyl": 26.184,
+"ester stilbene": 26.458,
+"ester terphenyl": 26.218,
+"ester biphenyl relaxed": 25.953,
+"Diels-Alder endo": 22.068,
+"Diels-Alder exo": 22.275
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 24.286,
+"ester biphenyl": 24.546,
+"ester stilbene": 24.802,
+"ester terphenyl": 24.728,
+"ester biphenyl relaxed": 24.328,
+"Diels-Alder endo": 22.215,
+"Diels-Alder exo": 22.412
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 25.831,
+"ester biphenyl": 26.229,
+"ester stilbene": 26.286,
+"ester terphenyl": 26.291,
+"ester biphenyl relaxed": 26.012,
+"Diels-Alder endo": 23.275,
+"Diels-Alder exo": 23.584
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 23.011,
+"ester biphenyl": 23.996,
+"ester stilbene": 23.72,
+"ester terphenyl": 24.126,
+"ester biphenyl relaxed": 23.134,
+"Diels-Alder endo": 25.453,
+"Diels-Alder exo": 25.305
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 28.662,
+"ester biphenyl": 29.086,
+"ester stilbene": 29.245,
+"ester terphenyl": 29.259,
+"ester biphenyl relaxed": 28.326,
+"Diels-Alder endo": 23.99,
+"Diels-Alder exo": 23.614
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 26.144,
+"ester biphenyl": 26.65,
+"ester stilbene": 26.764,
+"ester terphenyl": 26.771,
+"ester biphenyl relaxed": 25.649,
+"Diels-Alder endo": 24.294,
+"Diels-Alder exo": 23.858
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 21.871,
+"ester biphenyl": 21.565,
+"ester stilbene": 21.907,
+"ester terphenyl": 21.612,
+"ester biphenyl relaxed": 20.249,
+"Diels-Alder endo": 19.547,
+"Diels-Alder exo": 17.673
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 19.354,
+"ester biphenyl": 18.932,
+"ester stilbene": 19.247,
+"ester terphenyl": 19.097,
+"ester biphenyl relaxed": 18.177,
+"Diels-Alder endo": 17.866,
+"Diels-Alder exo": 16.083
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 19.163,
+"ester biphenyl": 18.986,
+"ester stilbene": 18.957,
+"ester terphenyl": 19.057,
+"ester biphenyl relaxed": 17.86,
+"Diels-Alder endo": 15.445,
+"Diels-Alder exo": 13.542
+}
+],
+"repair3/phys_only": [
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 22.174460484920644,
+"ester biphenyl": 22.275387661666628,
+"ester stilbene": 22.813981173603914,
+"ester terphenyl": 22.257812813228657,
+"ester biphenyl relaxed": 21.14688961515767,
+"Diels-Alder endo": 21.693667737398737,
+"Diels-Alder exo": 23.77751220896328
+},
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 21.857460484920644,
+"ester biphenyl": 21.887387661666626,
+"ester stilbene": 22.524981173603916,
+"ester terphenyl": 21.894812813228658,
+"ester biphenyl relaxed": 20.756889615157668,
+"Diels-Alder endo": 21.18166773739874,
+"Diels-Alder exo": 23.327512208963277
+},
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 22.85546048492064,
+"ester biphenyl": 22.922387661666626,
+"ester stilbene": 23.444981173603914,
+"ester terphenyl": 22.914812813228657,
+"ester biphenyl relaxed": 21.84188961515767,
+"Diels-Alder endo": 21.28466773739874,
+"Diels-Alder exo": 23.499512208963278
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 24.506460484920645,
+"ester biphenyl": 25.135387661666627,
+"ester stilbene": 25.505981173603914,
+"ester terphenyl": 25.158812813228657,
+"ester biphenyl relaxed": 23.82988961515767,
+"Diels-Alder endo": 19.530667737398737,
+"Diels-Alder exo": 20.37251220896328
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 25.254460484920642,
+"ester biphenyl": 25.847387661666627,
+"ester stilbene": 26.137981173603915,
+"ester terphenyl": 25.881812813228656,
+"ester biphenyl relaxed": 24.514889615157667,
+"Diels-Alder endo": 17.17866773739874,
+"Diels-Alder exo": 17.33851220896328
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 26.058460484920644,
+"ester biphenyl": 26.653387661666628,
+"ester stilbene": 26.946981173603916,
+"ester terphenyl": 26.653812813228658,
+"ester biphenyl relaxed": 25.42088961515767,
+"Diels-Alder endo": 17.32866773739874,
+"Diels-Alder exo": 17.79651220896328
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 28.91246048492064,
+"ester biphenyl": 28.993387661666628,
+"ester stilbene": 29.020981173603914,
+"ester terphenyl": 28.957812813228657,
+"ester biphenyl relaxed": 27.407889615157668,
+"Diels-Alder endo": 16.66366773739874,
+"Diels-Alder exo": 20.24551220896328
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 29.041460484920645,
+"ester biphenyl": 29.040387661666625,
+"ester stilbene": 29.227981173603915,
+"ester terphenyl": 29.037812813228655,
+"ester biphenyl relaxed": 27.466889615157665,
+"Diels-Alder endo": 16.13066773739874,
+"Diels-Alder exo": 19.57251220896328
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 29.215460484920644,
+"ester biphenyl": 29.27338766166663,
+"ester stilbene": 29.331981173603914,
+"ester terphenyl": 29.272812813228654,
+"ester biphenyl relaxed": 27.698889615157672,
+"Diels-Alder endo": 16.63766773739874,
+"Diels-Alder exo": 19.98051220896328
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 19.981460484920643,
+"ester biphenyl": 19.95038766166663,
+"ester stilbene": 20.092981173603913,
+"ester terphenyl": 19.913812813228656,
+"ester biphenyl relaxed": 18.76888961515767,
+"Diels-Alder endo": 17.05566773739874,
+"Diels-Alder exo": 20.01851220896328
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 21.569460484920643,
+"ester biphenyl": 21.702387661666627,
+"ester stilbene": 21.896981173603915,
+"ester terphenyl": 21.635812813228657,
+"ester biphenyl relaxed": 20.57988961515767,
+"Diels-Alder endo": 18.64266773739874,
+"Diels-Alder exo": 21.35251220896328
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 21.48046048492064,
+"ester biphenyl": 21.835387661666626,
+"ester stilbene": 21.870981173603916,
+"ester terphenyl": 21.780812813228657,
+"ester biphenyl relaxed": 20.70888961515767,
+"Diels-Alder endo": 18.903667737398738,
+"Diels-Alder exo": 21.513512208963277
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 27.705,
+"ester biphenyl": 27.455,
+"ester stilbene": 27.698,
+"ester terphenyl": 27.501,
+"ester biphenyl relaxed": 26.92,
+"Diels-Alder endo": 19.548,
+"Diels-Alder exo": 19.981
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 27.741,
+"ester biphenyl": 27.415,
+"ester stilbene": 27.94,
+"ester terphenyl": 27.505,
+"ester biphenyl relaxed": 26.907,
+"Diels-Alder endo": 18.374,
+"Diels-Alder exo": 18.916
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 27.676,
+"ester biphenyl": 27.388,
+"ester stilbene": 27.844,
+"ester terphenyl": 27.459,
+"ester biphenyl relaxed": 26.825,
+"Diels-Alder endo": 17.807,
+"Diels-Alder exo": 18.134
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 32.175,
+"ester biphenyl": 32.226,
+"ester stilbene": 32.931,
+"ester terphenyl": 32.471,
+"ester biphenyl relaxed": 33.07,
+"Diels-Alder endo": 15.583,
+"Diels-Alder exo": 17.73
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 32.14,
+"ester biphenyl": 32.272,
+"ester stilbene": 33.015,
+"ester terphenyl": 32.515,
+"ester biphenyl relaxed": 32.952,
+"Diels-Alder endo": 15.711,
+"Diels-Alder exo": 17.65
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 32.039,
+"ester biphenyl": 32.223,
+"ester stilbene": 32.746,
+"ester terphenyl": 32.452,
+"ester biphenyl relaxed": 32.98,
+"Diels-Alder endo": 15.185,
+"Diels-Alder exo": 17.527
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 30.459,
+"ester biphenyl": 30.846,
+"ester stilbene": 31.123,
+"ester terphenyl": 31.128,
+"ester biphenyl relaxed": 29.212,
+"Diels-Alder endo": 18.258,
+"Diels-Alder exo": 19.164
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 30.738,
+"ester biphenyl": 31.083,
+"ester stilbene": 31.396,
+"ester terphenyl": 31.373,
+"ester biphenyl relaxed": 29.42,
+"Diels-Alder endo": 18.773,
+"Diels-Alder exo": 19.463
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 30.716,
+"ester biphenyl": 30.945,
+"ester stilbene": 31.309,
+"ester terphenyl": 31.254,
+"ester biphenyl relaxed": 29.337,
+"Diels-Alder endo": 18.584,
+"Diels-Alder exo": 19.516
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 30.404,
+"ester biphenyl": 31.186,
+"ester stilbene": 31.187,
+"ester terphenyl": 31.445,
+"ester biphenyl relaxed": 29.724,
+"Diels-Alder endo": 18.062,
+"Diels-Alder exo": 20.075
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 30.804,
+"ester biphenyl": 31.733,
+"ester stilbene": 31.607,
+"ester terphenyl": 31.97,
+"ester biphenyl relaxed": 30.338,
+"Diels-Alder endo": 19.12,
+"Diels-Alder exo": 20.557
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 30.149,
+"ester biphenyl": 31.051,
+"ester stilbene": 30.982,
+"ester terphenyl": 31.3,
+"ester biphenyl relaxed": 29.57,
+"Diels-Alder endo": 18.489,
+"Diels-Alder exo": 20.455
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 26.615,
+"ester biphenyl": 26.16,
+"ester stilbene": 26.583,
+"ester terphenyl": 26.424,
+"ester biphenyl relaxed": 25.621,
+"Diels-Alder endo": 19.847,
+"Diels-Alder exo": 23.323
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 26.263,
+"ester biphenyl": 25.727,
+"ester stilbene": 26.109,
+"ester terphenyl": 25.931,
+"ester biphenyl relaxed": 25.2,
+"Diels-Alder endo": 19.15,
+"Diels-Alder exo": 22.542
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 26.116,
+"ester biphenyl": 25.822,
+"ester stilbene": 26.145,
+"ester terphenyl": 26.071,
+"ester biphenyl relaxed": 25.262,
+"Diels-Alder endo": 17.819,
+"Diels-Alder exo": 21.308
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 23.701,
+"ester biphenyl": 24.278,
+"ester stilbene": 24.649,
+"ester terphenyl": 24.561,
+"ester biphenyl relaxed": 24.171,
+"Diels-Alder endo": 20.234,
+"Diels-Alder exo": 20.947
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 23.562,
+"ester biphenyl": 24.051,
+"ester stilbene": 24.322,
+"ester terphenyl": 24.278,
+"ester biphenyl relaxed": 23.912,
+"Diels-Alder endo": 20.837,
+"Diels-Alder exo": 21.464
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 23.6,
+"ester biphenyl": 23.901,
+"ester stilbene": 24.229,
+"ester terphenyl": 24.145,
+"ester biphenyl relaxed": 23.684,
+"Diels-Alder endo": 21.35,
+"Diels-Alder exo": 21.724
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 27.141,
+"ester biphenyl": 28.078,
+"ester stilbene": 28.295,
+"ester terphenyl": 28.528,
+"ester biphenyl relaxed": 27.14,
+"Diels-Alder endo": 23.192,
+"Diels-Alder exo": 23.369
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 27.269,
+"ester biphenyl": 28.143,
+"ester stilbene": 28.277,
+"ester terphenyl": 28.556,
+"ester biphenyl relaxed": 27.195,
+"Diels-Alder endo": 21.622,
+"Diels-Alder exo": 21.94
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 27.942,
+"ester biphenyl": 28.908,
+"ester stilbene": 29.008,
+"ester terphenyl": 29.329,
+"ester biphenyl relaxed": 27.937,
+"Diels-Alder endo": 23.222,
+"Diels-Alder exo": 23.419
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 26.964,
+"ester biphenyl": 26.952,
+"ester stilbene": 27.365,
+"ester terphenyl": 27.175,
+"ester biphenyl relaxed": 26.101,
+"Diels-Alder endo": 18.315,
+"Diels-Alder exo": 17.425
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 26.11,
+"ester biphenyl": 26.069,
+"ester stilbene": 26.575,
+"ester terphenyl": 26.369,
+"ester biphenyl relaxed": 25.202,
+"Diels-Alder endo": 17.292,
+"Diels-Alder exo": 16.068
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 26.423,
+"ester biphenyl": 26.362,
+"ester stilbene": 26.823,
+"ester terphenyl": 26.671,
+"ester biphenyl relaxed": 25.53,
+"Diels-Alder endo": 19.386,
+"Diels-Alder exo": 18.47
+}
+],
+"repair3/phys_paired": [
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 21.273460484920644,
+"ester biphenyl": 21.088387661666626,
+"ester stilbene": 21.580981173603917,
+"ester terphenyl": 21.111812813228656,
+"ester biphenyl relaxed": 20.07488961515767,
+"Diels-Alder endo": 19.374667737398738,
+"Diels-Alder exo": 20.89051220896328
+},
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 22.95146048492064,
+"ester biphenyl": 23.125387661666625,
+"ester stilbene": 23.604981173603914,
+"ester terphenyl": 23.147812813228658,
+"ester biphenyl relaxed": 22.23088961515767,
+"Diels-Alder endo": 25.75866773739874,
+"Diels-Alder exo": 27.528512208963278
+},
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 23.875460484920644,
+"ester biphenyl": 23.734387661666627,
+"ester stilbene": 24.501981173603916,
+"ester terphenyl": 23.778812813228658,
+"ester biphenyl relaxed": 22.677889615157667,
+"Diels-Alder endo": 18.80066773739874,
+"Diels-Alder exo": 20.682512208963278
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 27.241460484920644,
+"ester biphenyl": 27.692387661666626,
+"ester stilbene": 28.217981173603917,
+"ester terphenyl": 27.726812813228655,
+"ester biphenyl relaxed": 26.776889615157668,
+"Diels-Alder endo": 15.871667737398738,
+"Diels-Alder exo": 15.87651220896328
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 28.31746048492064,
+"ester biphenyl": 28.67238766166663,
+"ester stilbene": 29.151981173603914,
+"ester terphenyl": 28.680812813228656,
+"ester biphenyl relaxed": 27.77588961515767,
+"Diels-Alder endo": 16.29966773739874,
+"Diels-Alder exo": 16.443512208963277
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 26.507460484920642,
+"ester biphenyl": 26.54938766166663,
+"ester stilbene": 27.013981173603916,
+"ester terphenyl": 26.603812813228657,
+"ester biphenyl relaxed": 26.180889615157668,
+"Diels-Alder endo": 16.900667737398738,
+"Diels-Alder exo": 17.14551220896328
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 31.227460484920645,
+"ester biphenyl": 31.41038766166663,
+"ester stilbene": 31.443981173603916,
+"ester terphenyl": 31.38981281322866,
+"ester biphenyl relaxed": 30.179889615157666,
+"Diels-Alder endo": 19.02366773739874,
+"Diels-Alder exo": 24.41151220896328
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 28.766460484920646,
+"ester biphenyl": 28.77938766166663,
+"ester stilbene": 28.642981173603914,
+"ester terphenyl": 28.728812813228657,
+"ester biphenyl relaxed": 27.53488961515767,
+"Diels-Alder endo": 18.69866773739874,
+"Diels-Alder exo": 24.17351220896328
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 27.553460484920645,
+"ester biphenyl": 27.705387661666624,
+"ester stilbene": 27.667981173603913,
+"ester terphenyl": 27.708812813228654,
+"ester biphenyl relaxed": 26.517889615157667,
+"Diels-Alder endo": 17.20666773739874,
+"Diels-Alder exo": 22.58851220896328
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 28.38746048492064,
+"ester biphenyl": 28.603387661666627,
+"ester stilbene": 28.740981173603913,
+"ester terphenyl": 28.54481281322866,
+"ester biphenyl relaxed": 27.840889615157668,
+"Diels-Alder endo": 16.43666773739874,
+"Diels-Alder exo": 20.563512208963278
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 28.161460484920642,
+"ester biphenyl": 28.28238766166663,
+"ester stilbene": 28.461981173603917,
+"ester terphenyl": 28.219812813228657,
+"ester biphenyl relaxed": 27.512889615157672,
+"Diels-Alder endo": 16.411667737398737,
+"Diels-Alder exo": 20.48251220896328
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 28.346460484920645,
+"ester biphenyl": 28.457387661666626,
+"ester stilbene": 28.517981173603914,
+"ester terphenyl": 28.37381281322866,
+"ester biphenyl relaxed": 27.68988961515767,
+"Diels-Alder endo": 16.73566773739874,
+"Diels-Alder exo": 20.775512208963278
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 27.697,
+"ester biphenyl": 27.577,
+"ester stilbene": 27.904,
+"ester terphenyl": 27.647,
+"ester biphenyl relaxed": 27.181,
+"Diels-Alder endo": 19.632,
+"Diels-Alder exo": 20.292
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 27.877,
+"ester biphenyl": 27.961,
+"ester stilbene": 28.397,
+"ester terphenyl": 28.012,
+"ester biphenyl relaxed": 27.609,
+"Diels-Alder endo": 19.084,
+"Diels-Alder exo": 19.801
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 26.815,
+"ester biphenyl": 26.666,
+"ester stilbene": 27.014,
+"ester terphenyl": 26.651,
+"ester biphenyl relaxed": 26.195,
+"Diels-Alder endo": 20.224,
+"Diels-Alder exo": 20.973
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 32.446,
+"ester biphenyl": 32.607,
+"ester stilbene": 33.06,
+"ester terphenyl": 32.746,
+"ester biphenyl relaxed": 33.434,
+"Diels-Alder endo": 15.403,
+"Diels-Alder exo": 17.481
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 32.447,
+"ester biphenyl": 32.459,
+"ester stilbene": 32.819,
+"ester terphenyl": 32.56,
+"ester biphenyl relaxed": 33.201,
+"Diels-Alder endo": 17.649,
+"Diels-Alder exo": 19.968
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 32.825,
+"ester biphenyl": 32.713,
+"ester stilbene": 33.156,
+"ester terphenyl": 32.828,
+"ester biphenyl relaxed": 33.653,
+"Diels-Alder endo": 16.842,
+"Diels-Alder exo": 18.923
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 32.321,
+"ester biphenyl": 32.563,
+"ester stilbene": 32.754,
+"ester terphenyl": 32.719,
+"ester biphenyl relaxed": 31.218,
+"Diels-Alder endo": 20.506,
+"Diels-Alder exo": 20.778
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 32.807,
+"ester biphenyl": 33.204,
+"ester stilbene": 33.284,
+"ester terphenyl": 33.352,
+"ester biphenyl relaxed": 31.701,
+"Diels-Alder endo": 21.546,
+"Diels-Alder exo": 22.104
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 30.98,
+"ester biphenyl": 31.279,
+"ester stilbene": 31.405,
+"ester terphenyl": 31.438,
+"ester biphenyl relaxed": 29.973,
+"Diels-Alder endo": 19.413,
+"Diels-Alder exo": 19.908
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 31.523,
+"ester biphenyl": 32.072,
+"ester stilbene": 32.014,
+"ester terphenyl": 32.198,
+"ester biphenyl relaxed": 30.66,
+"Diels-Alder endo": 20.554,
+"Diels-Alder exo": 21.996
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 31.474,
+"ester biphenyl": 31.983,
+"ester stilbene": 31.877,
+"ester terphenyl": 32.061,
+"ester biphenyl relaxed": 30.571,
+"Diels-Alder endo": 21.084,
+"Diels-Alder exo": 22.35
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 31.637,
+"ester biphenyl": 32.025,
+"ester stilbene": 32.03,
+"ester terphenyl": 32.108,
+"ester biphenyl relaxed": 30.584,
+"Diels-Alder endo": 19.667,
+"Diels-Alder exo": 21.106
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 25.629,
+"ester biphenyl": 25.853,
+"ester stilbene": 25.857,
+"ester terphenyl": 26.001,
+"ester biphenyl relaxed": 25.25,
+"Diels-Alder endo": 15.712,
+"Diels-Alder exo": 19.275
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 27.922,
+"ester biphenyl": 27.964,
+"ester stilbene": 27.975,
+"ester terphenyl": 28.077,
+"ester biphenyl relaxed": 27.509,
+"Diels-Alder endo": 18.536,
+"Diels-Alder exo": 21.745
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 24.157,
+"ester biphenyl": 24.362,
+"ester stilbene": 24.296,
+"ester terphenyl": 24.55,
+"ester biphenyl relaxed": 23.834,
+"Diels-Alder endo": 14.366,
+"Diels-Alder exo": 17.856
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 21.511,
+"ester biphenyl": 21.822,
+"ester stilbene": 21.627,
+"ester terphenyl": 21.844,
+"ester biphenyl relaxed": 21.321,
+"Diels-Alder endo": 18.583,
+"Diels-Alder exo": 19.214
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 20.135,
+"ester biphenyl": 20.841,
+"ester stilbene": 20.537,
+"ester terphenyl": 20.82,
+"ester biphenyl relaxed": 20.373,
+"Diels-Alder endo": 24.748,
+"Diels-Alder exo": 25.062
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 19.021,
+"ester biphenyl": 19.158,
+"ester stilbene": 19.222,
+"ester terphenyl": 19.151,
+"ester biphenyl relaxed": 18.789,
+"Diels-Alder endo": 22.555,
+"Diels-Alder exo": 22.359
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 27.034,
+"ester biphenyl": 27.14,
+"ester stilbene": 27.35,
+"ester terphenyl": 27.238,
+"ester biphenyl relaxed": 26.308,
+"Diels-Alder endo": 26.862,
+"Diels-Alder exo": 26.692
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 29.313,
+"ester biphenyl": 30.328,
+"ester stilbene": 30.46,
+"ester terphenyl": 30.685,
+"ester biphenyl relaxed": 29.416,
+"Diels-Alder endo": 24.177,
+"Diels-Alder exo": 24.092
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 25.658,
+"ester biphenyl": 26.113,
+"ester stilbene": 26.322,
+"ester terphenyl": 26.3,
+"ester biphenyl relaxed": 25.165,
+"Diels-Alder endo": 22.329,
+"Diels-Alder exo": 22.839
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 28.033,
+"ester biphenyl": 28.017,
+"ester stilbene": 28.145,
+"ester terphenyl": 28.056,
+"ester biphenyl relaxed": 27.325,
+"Diels-Alder endo": 18.605,
+"Diels-Alder exo": 17.635
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 27.605,
+"ester biphenyl": 27.486,
+"ester stilbene": 27.876,
+"ester terphenyl": 27.647,
+"ester biphenyl relaxed": 26.814,
+"Diels-Alder endo": 17.934,
+"Diels-Alder exo": 17.492
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 23.764,
+"ester biphenyl": 23.951,
+"ester stilbene": 24.215,
+"ester terphenyl": 24.196,
+"ester biphenyl relaxed": 22.946,
+"Diels-Alder endo": 17.606,
+"Diels-Alder exo": 17.246
+}
+],
+"repair4/paired-4": [
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 25.400460484920643,
+"ester biphenyl": 25.493387661666628,
+"ester stilbene": 26.011981173603914,
+"ester terphenyl": 25.480812813228656,
+"ester biphenyl relaxed": 24.66788961515767,
+"Diels-Alder endo": 19.23566773739874,
+"Diels-Alder exo": 21.61351220896328
+},
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 25.624460484920643,
+"ester biphenyl": 25.726387661666628,
+"ester stilbene": 26.264981173603914,
+"ester terphenyl": 25.704812813228656,
+"ester biphenyl relaxed": 24.94988961515767,
+"Diels-Alder endo": 19.44466773739874,
+"Diels-Alder exo": 21.81751220896328
+},
+{
+"checkpoint": "aimnet2-rxn_0",
+"ester phenyl": 25.19846048492064,
+"ester biphenyl": 25.410387661666626,
+"ester stilbene": 25.805981173603914,
+"ester terphenyl": 25.398812813228655,
+"ester biphenyl relaxed": 24.569889615157667,
+"Diels-Alder endo": 19.106667737398737,
+"Diels-Alder exo": 21.53651220896328
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 24.878460484920645,
+"ester biphenyl": 25.109387661666627,
+"ester stilbene": 25.416981173603915,
+"ester terphenyl": 25.153812813228658,
+"ester biphenyl relaxed": 24.04588961515767,
+"Diels-Alder endo": 16.41966773739874,
+"Diels-Alder exo": 16.621512208963278
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 24.562460484920642,
+"ester biphenyl": 24.795387661666627,
+"ester stilbene": 25.253981173603915,
+"ester terphenyl": 24.845812813228658,
+"ester biphenyl relaxed": 23.564889615157668,
+"Diels-Alder endo": 16.24766773739874,
+"Diels-Alder exo": 16.35151220896328
+},
+{
+"checkpoint": "aimnet2-rxn_1",
+"ester phenyl": 24.792460484920642,
+"ester biphenyl": 25.096387661666625,
+"ester stilbene": 25.524981173603916,
+"ester terphenyl": 25.157812813228656,
+"ester biphenyl relaxed": 23.965889615157668,
+"Diels-Alder endo": 17.685667737398738,
+"Diels-Alder exo": 17.89951220896328
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 28.605460484920645,
+"ester biphenyl": 28.868387661666628,
+"ester stilbene": 28.869981173603918,
+"ester terphenyl": 28.882812813228654,
+"ester biphenyl relaxed": 27.27188961515767,
+"Diels-Alder endo": 21.054667737398738,
+"Diels-Alder exo": 24.779512208963276
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 29.526460484920644,
+"ester biphenyl": 29.796387661666625,
+"ester stilbene": 29.747981173603918,
+"ester terphenyl": 29.732812813228655,
+"ester biphenyl relaxed": 28.30688961515767,
+"Diels-Alder endo": 23.62566773739874,
+"Diels-Alder exo": 26.40251220896328
+},
+{
+"checkpoint": "aimnet2-rxn_2",
+"ester phenyl": 26.917460484920642,
+"ester biphenyl": 27.27338766166663,
+"ester stilbene": 27.447981173603914,
+"ester terphenyl": 27.15981281322866,
+"ester biphenyl relaxed": 25.683889615157668,
+"Diels-Alder endo": 24.14766773739874,
+"Diels-Alder exo": 27.105512208963276
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 27.66546048492064,
+"ester biphenyl": 27.945387661666626,
+"ester stilbene": 28.037981173603917,
+"ester terphenyl": 27.87081281322866,
+"ester biphenyl relaxed": 27.200889615157667,
+"Diels-Alder endo": 16.64966773739874,
+"Diels-Alder exo": 20.54151220896328
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 27.258460484920644,
+"ester biphenyl": 27.442387661666626,
+"ester stilbene": 27.593981173603915,
+"ester terphenyl": 27.371812813228658,
+"ester biphenyl relaxed": 26.648889615157668,
+"Diels-Alder endo": 17.08766773739874,
+"Diels-Alder exo": 20.79651220896328
+},
+{
+"checkpoint": "aimnet2-rxn_3",
+"ester phenyl": 27.644460484920646,
+"ester biphenyl": 27.894387661666624,
+"ester stilbene": 28.033981173603912,
+"ester terphenyl": 27.82281281322866,
+"ester biphenyl relaxed": 27.15288961515767,
+"Diels-Alder endo": 16.429667737398738,
+"Diels-Alder exo": 20.37851220896328
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 25.705,
+"ester biphenyl": 25.622,
+"ester stilbene": 25.948,
+"ester terphenyl": 25.619,
+"ester biphenyl relaxed": 24.814,
+"Diels-Alder endo": 15.093,
+"Diels-Alder exo": 15.314
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 25.162,
+"ester biphenyl": 24.891,
+"ester stilbene": 25.029,
+"ester terphenyl": 24.991,
+"ester biphenyl relaxed": 24.082,
+"Diels-Alder endo": 16.221,
+"Diels-Alder exo": 16.059
+},
+{
+"checkpoint": "aimnet2-nse_0",
+"ester phenyl": 25.964,
+"ester biphenyl": 25.855,
+"ester stilbene": 25.947,
+"ester terphenyl": 25.858,
+"ester biphenyl relaxed": 25.137,
+"Diels-Alder endo": 17.339,
+"Diels-Alder exo": 17.625
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 31.363,
+"ester biphenyl": 31.405,
+"ester stilbene": 31.895,
+"ester terphenyl": 31.578,
+"ester biphenyl relaxed": 32.44,
+"Diels-Alder endo": 15.724,
+"Diels-Alder exo": 17.197
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 32.006,
+"ester biphenyl": 31.845,
+"ester stilbene": 32.253,
+"ester terphenyl": 31.941,
+"ester biphenyl relaxed": 32.954,
+"Diels-Alder endo": 16.88,
+"Diels-Alder exo": 18.3
+},
+{
+"checkpoint": "aimnet2-nse_1",
+"ester phenyl": 31.822,
+"ester biphenyl": 32.126,
+"ester stilbene": 32.782,
+"ester terphenyl": 32.288,
+"ester biphenyl relaxed": 33.082,
+"Diels-Alder endo": 16.892,
+"Diels-Alder exo": 18.182
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 29.324,
+"ester biphenyl": 29.704,
+"ester stilbene": 29.835,
+"ester terphenyl": 29.835,
+"ester biphenyl relaxed": 27.886,
+"Diels-Alder endo": 17.251,
+"Diels-Alder exo": 17.258
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 26.816,
+"ester biphenyl": 26.775,
+"ester stilbene": 27.083,
+"ester terphenyl": 26.879,
+"ester biphenyl relaxed": 25.195,
+"Diels-Alder endo": 17.534,
+"Diels-Alder exo": 17.366
+},
+{
+"checkpoint": "aimnet2-nse_2",
+"ester phenyl": 30.053,
+"ester biphenyl": 30.369,
+"ester stilbene": 30.706,
+"ester terphenyl": 30.53,
+"ester biphenyl relaxed": 28.738,
+"Diels-Alder endo": 15.414,
+"Diels-Alder exo": 15.411
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 28.921,
+"ester biphenyl": 28.843,
+"ester stilbene": 28.627,
+"ester terphenyl": 28.824,
+"ester biphenyl relaxed": 27.214,
+"Diels-Alder endo": 16.228,
+"Diels-Alder exo": 17.767
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 32.461,
+"ester biphenyl": 32.887,
+"ester stilbene": 33.083,
+"ester terphenyl": 33.066,
+"ester biphenyl relaxed": 31.393,
+"Diels-Alder endo": 17.376,
+"Diels-Alder exo": 18.563
+},
+{
+"checkpoint": "aimnet2-nse_3",
+"ester phenyl": 29.31,
+"ester biphenyl": 29.478,
+"ester stilbene": 29.494,
+"ester terphenyl": 29.513,
+"ester biphenyl relaxed": 27.701,
+"Diels-Alder endo": 17.502,
+"Diels-Alder exo": 19.231
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 28.626,
+"ester biphenyl": 28.526,
+"ester stilbene": 28.836,
+"ester terphenyl": 28.729,
+"ester biphenyl relaxed": 28.097,
+"Diels-Alder endo": 15.163,
+"Diels-Alder exo": 19.728
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 28.508,
+"ester biphenyl": 28.34,
+"ester stilbene": 28.649,
+"ester terphenyl": 28.543,
+"ester biphenyl relaxed": 27.934,
+"Diels-Alder endo": 14.869,
+"Diels-Alder exo": 19.383
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_0",
+"ester phenyl": 28.077,
+"ester biphenyl": 27.887,
+"ester stilbene": 28.19,
+"ester terphenyl": 28.077,
+"ester biphenyl relaxed": 27.466,
+"Diels-Alder endo": 14.975,
+"Diels-Alder exo": 19.55
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 26.683,
+"ester biphenyl": 26.521,
+"ester stilbene": 26.657,
+"ester terphenyl": 26.618,
+"ester biphenyl relaxed": 26.626,
+"Diels-Alder endo": 26.396,
+"Diels-Alder exo": 26.168
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 26.433,
+"ester biphenyl": 26.52,
+"ester stilbene": 26.769,
+"ester terphenyl": 26.624,
+"ester biphenyl relaxed": 26.425,
+"Diels-Alder endo": 25.762,
+"Diels-Alder exo": 25.429
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_1",
+"ester phenyl": 28.359,
+"ester biphenyl": 28.829,
+"ester stilbene": 29.115,
+"ester terphenyl": 28.764,
+"ester biphenyl relaxed": 28.475,
+"Diels-Alder endo": 25.914,
+"Diels-Alder exo": 25.266
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 30.45,
+"ester biphenyl": 31.061,
+"ester stilbene": 30.846,
+"ester terphenyl": 31.197,
+"ester biphenyl relaxed": 30.233,
+"Diels-Alder endo": 24.475,
+"Diels-Alder exo": 24.331
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 28.426,
+"ester biphenyl": 29.346,
+"ester stilbene": 29.373,
+"ester terphenyl": 29.556,
+"ester biphenyl relaxed": 28.529,
+"Diels-Alder endo": 23.127,
+"Diels-Alder exo": 22.765
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_2",
+"ester phenyl": 28.976,
+"ester biphenyl": 29.626,
+"ester stilbene": 29.678,
+"ester terphenyl": 29.733,
+"ester biphenyl relaxed": 28.766,
+"Diels-Alder endo": 24.826,
+"Diels-Alder exo": 24.829
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 27.476,
+"ester biphenyl": 27.461,
+"ester stilbene": 27.65,
+"ester terphenyl": 27.553,
+"ester biphenyl relaxed": 26.714,
+"Diels-Alder endo": 21.0,
+"Diels-Alder exo": 19.956
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 27.006,
+"ester biphenyl": 26.825,
+"ester stilbene": 27.136,
+"ester terphenyl": 26.883,
+"ester biphenyl relaxed": 26.075,
+"Diels-Alder endo": 20.41,
+"Diels-Alder exo": 19.297
+},
+{
+"checkpoint": "aimnet2-wb97m-d3_3",
+"ester phenyl": 26.881,
+"ester biphenyl": 27.044,
+"ester stilbene": 27.075,
+"ester terphenyl": 27.145,
+"ester biphenyl relaxed": 26.13,
+"Diels-Alder endo": 20.912,
+"Diels-Alder exo": 19.96
+}
+]
+}
+}

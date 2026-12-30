@@ -2,7 +2,7 @@
 """Summary of repair round three. Standard library only. kcal/mol."""
 import json
 from pathlib import Path
-R = Path(__file__).resolve().parent / "results"; LONG = ["biphenyl", "stilbene", "terphenyl"]
+R = next(p for p in (Path(__file__).resolve().parent / "results", Path(__file__).resolve().parents[2] / "results" / "repair3") if p.exists()); LONG = ["biphenyl", "stilbene", "terphenyl"]
 NEW = ["CH2", "bibenzyl", "ether", "amine", "amide", "azo", "quaterphenyl"]
 FAM = {"RXN": "aimnet2-rxn", "NSE": "aimnet2-nse", "Standard": "aimnet2-wb97m-d3", "ALL": "aimnet2"}
 mean = lambda v: sum(v) / len(v) if v else float("nan")
