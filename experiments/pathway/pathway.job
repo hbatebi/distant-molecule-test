@@ -1,0 +1,18 @@
+#!/bin/bash -l
+#SBATCH --job-name=pathway
+#SBATCH --ntasks=16
+#SBATCH --gres=gpu:a40:1
+#SBATCH --time=02:00:00
+#SBATCH --export=NONE
+#SBATCH --output=pathway_%j.out
+#SBATCH --error=pathway_%j.err
+unset SLURM_EXPORT_ENV
+cd "$SLURM_SUBMIT_DIR"
+module load python/3.12-base
+OLD="$PWD/../repair"
+[ -x "$OLD/venv/bin/python" ] || { echo "Put pathway next to the repair folder: $OLD/venv not found"; exit 1; }
+export AIMNET_CACHE_DIR="$OLD/weights" OMP_NUM_THREADS=2 WARP_CACHE_PATH="${TMPDIR:-/tmp}/warp"
+"$OLD/venv/bin/python" pathway.py
+"$OLD/venv/bin/python" summarize.py | tee summary.txt
+tar -czf pathway_results.tar.gz results summary.txt pathway_"$SLURM_JOB_ID".out pathway_"$SLURM_JOB_ID".err
+echo 'Send back: pathway_results.tar.gz'

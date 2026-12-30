@@ -20,6 +20,30 @@ The expected result is 0. As a check of the installation, MACE-POLAR-1-M gives �
 A result of zero does not show that a model is accurate. It can still transmit too little of a real substituent
 effect through a molecule; `report` therefore also compares with DFT.
 
+## Test your own reaction
+
+`check_reaction.py` needs two xyz files without a substituent: the reactant that will carry the substituent and the
+transition structure. Other reactants are not needed, because their energies cancel.
+
+```
+python check_reaction.py reactant.xyz ts.xyz --model aimnet2:aimnet2-rxn_1
+python check_reaction.py reactant.xyz ts.xyz --model mace:/path/to/file.model
+python check_reaction.py reactant.xyz ts.xyz --model my_model.py      # a file that defines `calculator`, any ASE calculator
+```
+
+Example with files of this repository, including the second check with bonded substituents and DFT values:
+
+```
+E=data/xyz/ester
+python check_reaction.py $E/biphenyl_H_reactant_ester.xyz $E/biphenyl_H_transition_structure.xyz --model mace:MACE-POLAR-1-M.model \
+    --substituent NO2 $E/biphenyl_NO2_reactant_ester.xyz $E/biphenyl_NO2_transition_structure.xyz \
+    --substituent NMe2 $E/biphenyl_NMe2_reactant_ester.xyz $E/biphenyl_NMe2_transition_structure.xyz --dft NO2=-0.61 NMe2=0.47
+```
+
+The result is a false effect of −0.12 kcal/mol and bonded effects of −0.59 (NO2) and +0.39 kcal/mol (NMe2).
+The program is intended for neutral closed-shell molecules in the gas phase. Use `--rotations 24` for models that are not
+exactly rotation-invariant, for example Orb models.
+
 ## AIMNet2 with a local charge correction
 
 ```python
@@ -40,7 +64,8 @@ of an ion is still shared by the whole system. `local_charge.py` gives a warning
 
 | Path | Content |
 |---|---|
-| `distant_molecule_test.py` | test for any ASE calculator |
+| `distant_molecule_test.py` | test for any ASE calculator, with the reactions of the study |
+| `check_reaction.py` | the same test for your own reaction |
 | `local_charge.py` | local charge correction and loader for the trained weights |
 | `data/` | structures and DFT energies (ωB97M-D3(BJ)/def2-TZVPP, kcal/mol) of the three reactions |
 | `data/xyz/` | the same structures as xyz files, with the optimized transition structures and reactants |
@@ -55,6 +80,7 @@ of an ion is still shared by the whole system. `local_charge.py` gives a warning
 | `experiments/repair4` | training with the local charge correction |
 | `experiments/transfer`, `experiments/absolute` | Diels–Alder reaction and full barriers |
 | `experiments/repair` | first training round and environment used by the others |
+| `experiments/pathway` | attempt to separate the effect of a bonded substituent into two parts (AIMNet2); did not meet its criteria |
 | `results/` | output of every model and every training run |
 | `models/` | weights trained with the local charge correction (36 files, about 320 MB) with checksums; weights of the other training versions are not included |
 
